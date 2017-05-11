@@ -2,8 +2,7 @@ Welcome to the karnam-vaibhav-webdev wiki!
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 PERSONAL INFORMATION
 
-Hi, im Vaibhav Karnam
-I am a graduate student pursuing computer science at Northeastern University.
+Hi, im Vaibhav Karnam, a graduate student pursuing computer science at Northeastern University.
 Previously i was working as a software engineer with Robert Bosch.
 I have experience working in .NET technologies such as C# and C++ and 
 web technologies such as ASP, XSL-FO etc.
