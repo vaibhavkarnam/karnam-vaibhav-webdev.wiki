@@ -31,7 +31,7 @@ o	Can view the market trends and the value of similar properties in the neighbou
 o	Can get access to the contact details of property owners of the properties they are interested in.   
 
 	Relationships of human users with other users:
-•	A potential buyer or tenant views the property details uploaded by the property owner.
+•	A potential buyer or tenant views the property details uploaded by the property owner.  
 •	A property owner identifies potential buyers using their profile data.
 
 	Relationships of human users with domain objects:   
