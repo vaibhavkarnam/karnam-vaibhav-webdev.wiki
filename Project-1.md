@@ -10,43 +10,42 @@ Additionally, demographic data at the city and neighbourhood level such as the a
 The website also makes it possible for the home buyers to post reviews about a property. These reviews can help other buyer make decisions on buying properties.
 
 	The potential domain objects for this project are:
-•	Property valuation: The value of a property is determined using the current market trends, the market value in the neighbourhood and value of comparable houses.
-•	Property details: Information about the property such as location, size, the number of beds/baths are given by the property owner.
-•	Neighbourhood data: Details of the neighbourhood such as distance to the nearest public transport station, crime rate, values of comparable houses in the neighbourhood are given to the users.
+•	Property valuation: The value of a property is determined using the current market trends, the market value in the neighbourhood and value of comparable houses.   
+•	Property details: Information about the property such as location, size, the number of beds/baths are given by the property owner.   
+•	Neighbourhood data: Details of the neighbourhood such as distance to the nearest public transport station, crime rate, values of comparable houses in the neighbourhood are given to the users.  
 
 	The potential human users for this domain are:
-•	Administrator: Manages user accounts and can control the contents being posted on the website.
-•	Anonymous: Has limited access to the property details, neighbourhood data and comparable houses.
-•	Property owner: Can upload his/her property details and obtain information on comparable houses, market trend charts and home evaluation charts.
-•	Property buyer or potential tenant: Can view property details, contact details of the property owner, neighbourhood data and comparable houses.
+•	Administrator: Manages user accounts and can control the contents being posted on the website.     
+•	Anonymous: Has limited access to the property details, neighbourhood data and comparable houses.    
+•	Property owner: Can upload his/her property details and obtain information on comparable houses, market trend charts and home evaluation charts.   
+•	Property buyer or potential tenant: Can view property details, contact details of the property owner, neighbourhood data and comparable houses.     
 
-	User goals accomplished by this website are:
-•	Property owner:
-o	Can obtain an estimate on the value of the property and set the selling rate accordingly.
-o	Can view the details of similar properties and current market trends.
-o	Can identify potential property buyers or tenants using their profile data.
-•	Property buyer or potential tenant:
-o	Can view a list of properties based on the requirements stated in the user profile.
-o	Can view the market trends and the value of similar properties in the neighbourhood.
-o	Can get access to the contact details of property owners of the properties they are interested in.
+	User goals accomplished by this website are:     
+•	Property owner:      
+o	Can obtain an estimate on the value of the property and set the selling rate accordingly.    
+o	Can view the details of similar properties and current market trends.   
+o	Can identify potential property buyers or tenants using their profile data.   
+•	Property buyer or potential tenant:   
+o	Can view a list of properties based on the requirements stated in the user profile.   
+o	Can view the market trends and the value of similar properties in the neighbourhood.   
+o	Can get access to the contact details of property owners of the properties they are interested in.   
 
 	Relationships of human users with other users:
 •	A potential buyer or tenant views the property details uploaded by the property owner.
 •	A property owner identifies potential buyers using their profile data.
 
-	Relationships of human users with domain objects:
-•	A property owner gets his property valuated.
-•	A property owner displays his property details to potential buyers.
-•	A property owner can view neighbourhood data and market trends.
+	Relationships of human users with domain objects:   
+•	A property owner gets his property valuated.   
+•	A property owner displays his property details to potential buyers.   
+•	A property owner can view neighbourhood data and market trends.   
+•	A property buyer can view the details of the property he is interested in.  
+•	A property buyer can view the neighbourhood data and comparable houses.  
 
-•	A property buyer can view the details of the property he is interested in.
-•	A property buyer can view the neighbourhood data and comparable houses.
+	Relationships of domain objects with other domain objects:  
+•	Neighbourhood data is obtained based on property details.  
+•	Neighbourhood data determines property valuation.  
 
-	Relationships of domain objects with other domain objects:
-•	Neighbourhood data is obtained based on property details.
-•	Neighbourhood data determines property valuation.
+•	Property value is calculated based on property details and neighbourhood data.   
 
-•	Property value is calculated based on property details and neighbourhood data.
-
-•	Property details determines property value and neighbourhood data.
+•	Property details determines property value and neighbourhood data.   
 
