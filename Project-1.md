@@ -1,5 +1,7 @@
 “Renting or Buying a house is such a pain!”, this what people think of when they want to search for houses. The process of renting and buying houses is indeed painstaking. It involves a lot of visits to look for property. It also involves brokers who usually demand hefty fees. This consumes a lot of money and more importantly time, which is limited for many people nowadays. The Application being developed eases the process of renting and buying property. It is being targeted for two main audience – people looking for houses i.e the buyers and people willing to rent or sell their houses i.e the sellers. The sellers list their properties for sale or rent on the application, where the buyers can look for houses as per their needs and contact the sellers for negotiation. Thus, the need for brokers is eliminated.
+
  Description of the proposed solution
+
 The proposed solution can be used both by the home owners and the buyers to sell (or rent) or buy properties. The solution uses the Zillow API to turn the site to a mini real-estate portal. The high-level overview of the solution is as follows:
 Each user creates a profile for themselves on the website. Property owners can upload a listing of the details their properties including pictures and their contact details. House hunters can view the listings and contact the house owners for further details.
 Similarly, the buyers can include in their profiles, information about what kind of property they are looking for. House owners can identify potential buyers and contact them using this data. 
