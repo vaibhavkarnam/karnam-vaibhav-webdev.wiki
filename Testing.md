@@ -4,7 +4,18 @@ Testing:
 
 Navigate to the login page. Enter username and password as alice and alice. This will lead you to the profile page. Here click on the contacts thumbnail and enter the name of any other user you would like to find and click on find contacts. The user will be listed below if found. Click on the user and you will navigate to the profile page of that user. Here click on add as a contact and back. On your profile page you can see that you will have that user listed as a contact in contacts tab. Also you will be listed under contact requests tab of that user. Once he accepts the request you will be listed on their contact list.
 
-2) A user searches for list of domain objects that match a criteria, A user views details of a particular domain object listed in the search results.
+2) A user searches for list of domain objects that match a criteria
+From the Home page as a anonymous user:
+
+On the home page start entering the address of the house you would like to find the details about. Google autocomplete will suggest you the a summarized list of addresses according to your location. Please enable your location for accurate predictions.
+
+From the profile page, logged in:
+
+From the profile page, click on the listed houses or liked houses tab. start entering the address you would like to find the details about. Google autocomplete will suggest you a list of addresses to choose from.
+
+Please note that the upon searching for displaying the list for the address prediction Google Places Api has been used and for the property details and rent estimate  Zillow Apis have been used.
+
+3) A user views details of a particular domain object listed in the search results.
 
 From the Home page as  a anonymous user:
 
