@@ -1,3 +1,3 @@
 The UML diagram for the proposed project is presented below
 
-![](https://www.gliffy.com/go/share/image/sgyfub2upnbotnwo40hc.png?utm_medium=live-embed&utm_source=googleapps)
+![](https://www.lucidchart.com/invitations/accept/c85a56d2-7cea-4bb9-a30d-ef3022fa0d77)
